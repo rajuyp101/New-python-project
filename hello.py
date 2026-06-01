@@ -17,3 +17,5 @@ time.sleep(1)
 
 print("\n✨ Welcome to the magnificent realm of Python! ✨")
 print("\n🎉 HELLO, WORLD! 🎉")
+
+#this is a sample code
