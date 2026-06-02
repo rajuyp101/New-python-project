@@ -1,4 +1,5 @@
 import time
+#the below one is the banner
 
 banner = r"""
 ╔══════════════════════════════════════════════╗
@@ -31,3 +32,4 @@ text = figlet_format("HELLO WORLD", font="slant")
 for color in ["red", "yellow", "green", "cyan", "blue", "magenta"]:
     print(colored(text, color))
     time.sleep(0.3)
+#as of now the end of code may expect the add ons.
