@@ -1,5 +1,5 @@
 import time
-#the below one is the banner
+
 
 banner = r"""
 ╔══════════════════════════════════════════════╗
